@@ -6222,3 +6222,70 @@ date,ticker,name,open,high,low,close,prev_close,change_pct,volume,value_iqd,trad
 2026-12-15,NSIA,Asia Insurance Company,,,,,,,0,,0
 2026-12-15,NELF,Elaf Insurance,,,,1.0,,,0,,0
 2026-12-15,IKFP,Kirkuk producing constructional materials,,,,1.92,,,0,,0
+2026-12-16,BASH,Ashur International Bank,0.26,0.26,0.25,0.25,0.25,0.0,7010000,1752600.0,4
+2026-12-16,BBOB,Bank of Baghdad,2.42,2.45,2.38,2.41,2.41,0.0,13230478,31848571.34,48
+2026-12-16,BCOI,Commercial Islamic Bank of Iraq,0.47,0.47,0.47,0.47,0.47,0.0,25000,11750.0,2
+2026-12-16,BGUC,Gulf Commercial Bank,0.29,0.29,0.29,0.29,0.29,0.0,31600000,9164000.0,5
+2026-12-16,BIIB,Iraqi Islamic Bank,0.97,0.97,0.95,0.95,0.98,-3.06,2020000,1934200.0,8
+2026-12-16,BIME,Middle East Bank,0.06,0.06,0.06,0.06,0.06,0.0,8575000,514500.0,3
+2026-12-16,BMNS,Al -Mansour Bank,1.81,1.83,1.8,1.8,1.81,-0.55,72777475,131645222.9,84
+2026-12-16,BNOI,National Bank of Iraq,3.02,3.04,3.01,3.01,3.02,-0.33,10501946,31823412.42,96
+2026-12-16,BSUC,Sumer Commercial Bank,0.2,0.2,0.2,0.2,0.2,0.0,43100000,8620000.0,15
+2026-12-16,BUND,United Bank,0.06,0.06,0.06,0.06,0.06,0.0,110000,6600.0,10
+2026-12-16,BUOI,Union Bank of Iraq,0.1,0.1,0.1,0.1,0.11,-9.09,1029607,102960.7,1
+2026-12-16,TASC,Asia Cell Telecommunication,13.2,13.2,13.0,13.0,13.2,-1.52,31742114,414658937.61,374
+2026-12-16,TZNI,Al-Khatam Telecom,3.33,3.33,3.33,3.33,3.33,0.0,22471,74828.43,10
+2026-12-16,SBPT,Baghdad - Iraq Transportation,18.0,18.0,17.9,17.9,18.0,-0.56,2321,41562.4,2
+2026-12-16,SKTA,Kharkh Tour Amuzement City,4.4,4.4,4.35,4.4,4.6,-4.35,6151000,26913708.1,20
+2026-12-16,SMOF,Al-Mosul for funfairs,6.8,6.8,6.6,6.65,6.54,1.68,112250,745800.0,6
+2026-12-16,SMRI,Mamoura Realestate ,1.87,1.87,1.79,1.81,1.87,-3.21,79038524,143814448.09,182
+2026-12-16,OMWJ,Amwaj lnternational  Real Estate,113.0,114.0,112.0,113.0,115.0,-1.74,88680,9976042.54,21
+2026-12-16,IBSD,Baghdad Soft Drinks,5.35,5.35,5.29,5.31,5.3,0.19,9466947,50366215.51,86
+2026-12-16,IITC,Iraqi For Tufted Carpets,15.0,15.0,15.0,15.0,15.0,0.0,117050,1755750.0,9
+2026-12-16,IKHC,Al -Khazer Construction Materials,1.05,1.05,1.05,1.05,1.05,0.0,175000,183750.0,1
+2026-12-16,IKLV,Al-Kindi of Veterinary Vaccines,2.3,2.3,2.3,2.3,2.1,9.52,70000,161000.0,4
+2026-12-16,IMAP,Al-Mansour Pharmaceuticals Industries,1.98,1.98,1.98,1.98,1.98,0.0,51790,102544.2,4
+2026-12-16,IRMC,Ready Made Clothes ,2.13,2.13,2.13,2.13,2.13,0.0,438,932.94,1
+2026-12-16,HBAG,Baghdad Hotel,13.0,13.0,12.99,13.0,13.0,0.0,212243,2757359.0,10
+2026-12-16,HBAY,Babylon Hotel,104.0,104.0,104.0,104.0,110.0,-5.45,2156,224224.0,3
+2026-12-16,HTVM,Tourist Village of Mosul dam,11.0,11.0,11.0,11.0,11.0,0.0,17304,190344.0,3
+2026-12-16,BROI,Credit Bank Of Iraq,0.46,0.46,0.46,0.46,0.46,0.0,15100000,6946000.0,32
+2026-12-16,NHAM,Al-Hamraa for Insurance,3.46,3.46,3.44,3.44,3.46,-0.58,3006,10342.64,3
+2026-12-16,SAEI,Al-Ameen Estate Investment,1.1,1.1,1.03,1.03,1.1,-6.36,142070,153392.16,17
+2026-12-16,IFCM,Fallujah for construction Materials,2.62,2.62,2.6,2.6,2.64,-1.5151515151515138,4050000,10556010.0,31
+2026-12-16,IHFI,National Furniture Industries,0.88,0.88,0.88,0.88,0.81,8.64,50000,44000.0,1
+2026-12-16,BMFI,Mosul Bank For Investment,0.11,0.11,0.11,0.11,0.11,0.0,14100000,1551000.0,3
+2026-12-16,IICM,Iraqi Carton Manufactories,1.4,1.4,1.4,1.4,1.39,0.72,100000,140000.0,1
+2026-12-16,IIDP,Iraqi Date Processing and Marketing,2.07,2.17,2.07,2.17,2.07,4.83,496040,1068926.0,21
+2026-12-16,IMCM,Modern Construction Materials,0.59,0.59,0.59,0.59,0.57,3.51,125272,73910.48,2
+2026-12-16,ITLI,The Light Industries,1.18,1.18,1.18,1.18,1.18,0.0,200,236.0,2
+2026-12-16,HISH,Ishtar Hotels,9.2,9.3,9.2,9.25,9.2,0.54,1413230,13078258.25,11
+2026-12-16,AISP,Iraqi for Seed Production,6.15,6.15,6.09,6.1,6.15,-0.81,19489221,119556096.03,75
+2026-12-16,BWAI,Al-Warka Bank,,0.1,0.09,0.09,,,32120535,2901443.27,9
+2026-12-16,FRSE,Rabee Securities,,9.25,9.25,9.25,,,7900,73075.0,2
+2026-12-16,INFF,National Food Industries Company,,0.44,0.42,0.43,,,8411801,3624645.38,25
+2026-12-16,BSAN,Al-Sanam Islamic Bank,,,,3.0,,,0,,0
+2026-12-16,BHAM,Hammurabi Commercial Bank,,,,,,,0,,0
+2026-12-16,FIDI,Iraqi Deposit Insurance Corporation,,,,1.0,,,0,,0
+2026-12-16,FKSX,Karmal Brokerage,,,,10.0,,,0,,0
+2026-12-16,FISH,Ishtar Gate for e-Paymant,,,,1.0,,,0,,0
+2026-12-16,SYAM,Blue Yam General Trading Company,,,,,,,0,,0
+2026-12-16,NAUR,UR International Insurance Company,,,,,,,0,,0
+2026-12-16,NKUI,Kurdistan Insurance,,,,0.5,,,0,,0
+2026-12-16,NQAB,Al-Qabas Insurance Company,,,,,,,0,,0
+2026-12-16,NSDQ,Al-Sadiq Insurance Company,,,,,,,0,,0
+2026-12-16,NGIO,International Insurance Company,,,,,,,0,,0
+2026-12-16,NBAD,Al Badia Insurance,,,,,,,0,,0
+2026-12-16,NUNI,International Union Insurance Company,,,,,,,0,,0
+2026-12-16,NKHA,Al-Khair Insurance Company,,,,,,,0,,0
+2026-12-16,NMAS,Almaseer lnsurance Company,,,,,,,0,,0
+2026-12-16,NBAT,Batek Insurance Company,,,,,,,0,,0
+2026-12-16,NZA,Zain lnsurance Company,,,,,,,0,,0
+2026-12-16,NDAR,Dar Altheqa Insurance Company,,,,,,,0,,0
+2026-12-16,NSHA,Shatt Al Arab Insurance,,,,1.0,,,0,,0
+2026-12-16,NDIL,Dilina Insurance Company,,,,,,,0,,0
+2026-12-16,NGAT,Asia Gate Insurance Company,,,,,,,0,,0
+2026-12-16,NSHQ,Shariq Insurance Company,,,,,,,0,,0
+2026-12-16,NSIA,Asia Insurance Company,,,,,,,0,,0
+2026-12-16,NELF,Elaf Insurance,,,,1.0,,,0,,0
+2026-12-16,IKFP,Kirkuk producing constructional materials,,,,1.92,,,0,,0
