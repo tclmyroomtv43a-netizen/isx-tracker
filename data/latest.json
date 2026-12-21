@@ -1,6 +1,6 @@
 {
   "AAHP": {
-    "date": "2026-12-13",
+    "date": "2026-12-21",
     "ticker": "AAHP",
     "name": "Al-Ahlyia agricultural production",
     "open": "2.0",
@@ -9,9 +9,9 @@
     "close": "2.0",
     "prev_close": "2.0",
     "change_pct": "0.0",
-    "volume": "901500",
-    "value_iqd": "1803000.0",
-    "trades": "1"
+    "volume": "25345",
+    "value_iqd": "50690.0",
+    "trades": "2"
   },
   "ABAP": {
     "date": "2026-12-20",
@@ -28,17 +28,17 @@
     "trades": "1"
   },
   "AIPM": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "AIPM",
     "name": "Agricultural Products Meat",
     "open": "4.3",
     "high": "4.3",
     "low": "4.3",
     "close": "4.3",
-    "prev_close": "4.15",
-    "change_pct": "3.61",
-    "volume": "1000000",
-    "value_iqd": "4300000.0",
+    "prev_close": "4.3",
+    "change_pct": "0.0",
+    "volume": "4000",
+    "value_iqd": "17200.0",
     "trades": "1"
   },
   "AIRP": {
@@ -56,21 +56,21 @@
     "trades": "2"
   },
   "AISP": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "AISP",
     "name": "Iraqi for Seed Production",
-    "open": "6.1",
-    "high": "6.1",
-    "low": "6.05",
-    "close": "6.05",
-    "prev_close": "6.1",
-    "change_pct": "-0.82",
-    "volume": "6063600",
-    "value_iqd": "36935460.0",
-    "trades": "18"
+    "open": "6.05",
+    "high": "6.05",
+    "low": "5.95",
+    "close": "6.03",
+    "prev_close": "6.05",
+    "change_pct": "-0.33",
+    "volume": "7014438",
+    "value_iqd": "42117687.79",
+    "trades": "54"
   },
   "AMAP": {
-    "date": "2026-12-17",
+    "date": "2026-12-21",
     "ticker": "AMAP",
     "name": "Modern for Animal Production",
     "open": "0.29",
@@ -79,9 +79,9 @@
     "close": "0.29",
     "prev_close": "0.29",
     "change_pct": "0.0",
-    "volume": "2851",
-    "value_iqd": "826.79",
-    "trades": "1"
+    "volume": "1984",
+    "value_iqd": "575.36",
+    "trades": "2"
   },
   "AMEF": {
     "date": "2026-12-01",
@@ -144,32 +144,32 @@
     "trades": "0"
   },
   "BASH": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "BASH",
     "name": "Ashur International Bank",
-    "open": "0.25",
-    "high": "0.25",
-    "low": "0.25",
-    "close": "0.25",
+    "open": "0.26",
+    "high": "0.3",
+    "low": "0.26",
+    "close": "0.3",
     "prev_close": "0.25",
-    "change_pct": "0.0",
-    "volume": "300000",
-    "value_iqd": "75000.0",
-    "trades": "2"
+    "change_pct": "20.0",
+    "volume": "459789",
+    "value_iqd": "134059.82",
+    "trades": "7"
   },
   "BBOB": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "BBOB",
     "name": "Bank of Baghdad",
     "open": "2.38",
-    "high": "2.39",
+    "high": "2.45",
     "low": "2.38",
-    "close": "2.38",
+    "close": "2.45",
     "prev_close": "2.38",
-    "change_pct": "0.0",
-    "volume": "8635360",
-    "value_iqd": "20574463.56",
-    "trades": "57"
+    "change_pct": "2.94",
+    "volume": "19937159",
+    "value_iqd": "47612188.42",
+    "trades": "122"
   },
   "BCIH": {
     "date": "2026-11-25",
@@ -180,46 +180,46 @@
     "trades": "0"
   },
   "BCOI": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "BCOI",
     "name": "Commercial Islamic Bank of Iraq",
     "open": "0.46",
-    "high": "0.47",
-    "low": "0.45",
+    "high": "0.46",
+    "low": "0.46",
     "close": "0.46",
     "prev_close": "0.46",
     "change_pct": "0.0",
-    "volume": "339320334",
-    "value_iqd": "156062983.71",
-    "trades": "23"
+    "volume": "27174015",
+    "value_iqd": "12500046.9",
+    "trades": "34"
   },
   "BEFI": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "BEFI",
     "name": "Economy Bank",
-    "open": "0.24",
-    "high": "0.25",
+    "open": "0.25",
+    "high": "0.27",
     "low": "0.24",
-    "close": "0.24",
+    "close": "0.25",
     "prev_close": "0.24",
-    "change_pct": "0.0",
-    "volume": "8034973",
-    "value_iqd": "1943393.52",
-    "trades": "7"
+    "change_pct": "4.17",
+    "volume": "148251749",
+    "value_iqd": "37953143.8",
+    "trades": "56"
   },
   "BELF": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "BELF",
     "name": "Elaf Islamic Bank",
-    "open": "0.33",
-    "high": "0.33",
-    "low": "0.33",
-    "close": "0.33",
-    "prev_close": "0.34",
-    "change_pct": "-2.94",
-    "volume": "83098",
-    "value_iqd": "27422.34",
-    "trades": "1"
+    "open": "0.36",
+    "high": "0.36",
+    "low": "0.36",
+    "close": "0.36",
+    "prev_close": "0.33",
+    "change_pct": "9.09",
+    "volume": "27611",
+    "value_iqd": "9939.96",
+    "trades": "2"
   },
   "BERI": {
     "date": "2026-12-02",
@@ -243,7 +243,7 @@
     "trades": "0"
   },
   "BGUC": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "BGUC",
     "name": "Gulf Commercial Bank",
     "open": "0.29",
@@ -252,19 +252,19 @@
     "close": "0.29",
     "prev_close": "0.29",
     "change_pct": "0.0",
-    "volume": "15009772",
-    "value_iqd": "4352833.88",
-    "trades": "6"
+    "volume": "126000000",
+    "value_iqd": "36540000.0",
+    "trades": "24"
   },
   "BHAM": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "BHAM",
     "name": "Hammurabi Commercial Bank",
     "volume": "0",
     "trades": "0"
   },
   "BIBI": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "BIBI",
     "name": "Investment Bank of Iraq",
     "open": "0.39",
@@ -273,9 +273,9 @@
     "close": "0.39",
     "prev_close": "0.39",
     "change_pct": "0.0",
-    "volume": "31290000",
-    "value_iqd": "12203100.0",
-    "trades": "9"
+    "volume": "506052135",
+    "value_iqd": "197360332.65",
+    "trades": "6"
   },
   "BIDB": {
     "date": "2026-11-25",
@@ -286,18 +286,18 @@
     "trades": "0"
   },
   "BIIB": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "BIIB",
     "name": "Iraqi Islamic Bank",
     "open": "0.94",
-    "high": "0.95",
-    "low": "0.93",
-    "close": "0.95",
-    "prev_close": "0.94",
-    "change_pct": "1.06",
-    "volume": "3609860",
-    "value_iqd": "3402283.02",
-    "trades": "24"
+    "high": "0.98",
+    "low": "0.94",
+    "close": "0.97",
+    "prev_close": "0.95",
+    "change_pct": "2.11",
+    "volume": "10210296",
+    "value_iqd": "9891646.27",
+    "trades": "49"
   },
   "BIME": {
     "date": "2026-12-20",
@@ -386,32 +386,32 @@
     "trades": "0"
   },
   "BMFI": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "BMFI",
     "name": "Mosul Bank For Investment",
     "open": "0.1",
-    "high": "0.11",
+    "high": "0.1",
     "low": "0.1",
     "close": "0.1",
     "prev_close": "0.1",
     "change_pct": "0.0",
-    "volume": "54388000",
-    "value_iqd": "5438900.0",
-    "trades": "18"
+    "volume": "31376620",
+    "value_iqd": "3137662.0",
+    "trades": "10"
   },
   "BMNS": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "BMNS",
     "name": "Al -Mansour Bank",
     "open": "1.83",
-    "high": "1.83",
+    "high": "1.88",
     "low": "1.83",
-    "close": "1.83",
+    "close": "1.88",
     "prev_close": "1.83",
-    "change_pct": "0.0",
-    "volume": "69313251",
-    "value_iqd": "126843249.33",
-    "trades": "107"
+    "change_pct": "2.73",
+    "volume": "47243932",
+    "value_iqd": "87298111.83",
+    "trades": "86"
   },
   "BMUI": {
     "date": "2026-11-25",
@@ -436,18 +436,18 @@
     "trades": "23"
   },
   "BNOI": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "BNOI",
     "name": "National Bank of Iraq",
-    "open": "3.03",
-    "high": "3.06",
-    "low": "3.03",
-    "close": "3.05",
-    "prev_close": "3.03",
-    "change_pct": "0.66",
-    "volume": "5936730",
-    "value_iqd": "18107037.58",
-    "trades": "83"
+    "open": "3.05",
+    "high": "3.1",
+    "low": "3.05",
+    "close": "3.1",
+    "prev_close": "3.05",
+    "change_pct": "1.64",
+    "volume": "17798162",
+    "value_iqd": "55014098.74",
+    "trades": "91"
   },
   "BQAB": {
     "date": "2026-11-25",
@@ -474,18 +474,18 @@
     "trades": "0"
   },
   "BROI": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "BROI",
     "name": "Credit Bank Of Iraq",
-    "open": "0.46",
-    "high": "0.48",
-    "low": "0.46",
-    "close": "0.48",
-    "prev_close": "0.46",
-    "change_pct": "4.35",
-    "volume": "1020000",
-    "value_iqd": "469600.0",
-    "trades": "2"
+    "open": "0.47",
+    "high": "0.47",
+    "low": "0.47",
+    "close": "0.47",
+    "prev_close": "0.48",
+    "change_pct": "-2.08",
+    "volume": "8000",
+    "value_iqd": "3760.0",
+    "trades": "8"
   },
   "BRTB": {
     "date": "2026-11-25",
@@ -496,29 +496,26 @@
     "trades": "0"
   },
   "BSAN": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "BSAN",
     "name": "Al-Sanam Islamic Bank",
-    "high": "3.0",
-    "low": "3.0",
     "close": "3.0",
-    "volume": "23495000",
-    "value_iqd": "70485000.0",
-    "trades": "1"
+    "volume": "0",
+    "trades": "0"
   },
   "BSUC": {
-    "date": "2026-12-17",
+    "date": "2026-12-21",
     "ticker": "BSUC",
     "name": "Sumer Commercial Bank",
-    "open": "0.19",
+    "open": "0.2",
     "high": "0.2",
-    "low": "0.19",
+    "low": "0.2",
     "close": "0.2",
     "prev_close": "0.2",
     "change_pct": "0.0",
-    "volume": "4210300",
-    "value_iqd": "829957.0",
-    "trades": "17"
+    "volume": "25000",
+    "value_iqd": "5000.0",
+    "trades": "2"
   },
   "BTRI": {
     "date": "2026-11-25",
@@ -537,18 +534,18 @@
     "trades": "0"
   },
   "BUND": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "BUND",
     "name": "United Bank",
     "open": "0.06",
     "high": "0.06",
-    "low": "0.05",
-    "close": "0.05",
-    "prev_close": "0.06",
-    "change_pct": "-16.67",
-    "volume": "18100248",
-    "value_iqd": "906014.88",
-    "trades": "21"
+    "low": "0.06",
+    "close": "0.06",
+    "prev_close": "0.05",
+    "change_pct": "20.0",
+    "volume": "19315",
+    "value_iqd": "1158.9",
+    "trades": "1"
   },
   "BUOI": {
     "date": "2026-12-16",
@@ -565,15 +562,15 @@
     "trades": "1"
   },
   "BWAI": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "BWAI",
     "name": "Al-Warka Bank",
     "high": "0.1",
-    "low": "0.09",
+    "low": "0.1",
     "close": "0.1",
-    "volume": "28088000",
-    "value_iqd": "2803620.0",
-    "trades": "21"
+    "volume": "27595787",
+    "value_iqd": "2759578.7",
+    "trades": "2"
   },
   "BWOR": {
     "date": "2026-11-25",
@@ -584,7 +581,7 @@
     "trades": "0"
   },
   "FIDI": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "FIDI",
     "name": "Iraqi Deposit Insurance Corporation",
     "close": "1.0",
@@ -592,7 +589,7 @@
     "trades": "0"
   },
   "FISH": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "FISH",
     "name": "Ishtar Gate for e-Paymant",
     "close": "1.0",
@@ -600,7 +597,7 @@
     "trades": "0"
   },
   "FKSX": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "FKSX",
     "name": "Karmal Brokerage",
     "close": "10.0",
@@ -608,15 +605,15 @@
     "trades": "0"
   },
   "FRSE": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "FRSE",
     "name": "Rabee Securities",
     "high": "9.25",
-    "low": "9.25",
-    "close": "9.25",
-    "volume": "322",
-    "value_iqd": "2978.5",
-    "trades": "1"
+    "low": "9.15",
+    "close": "9.24",
+    "volume": "15817",
+    "value_iqd": "146207.25",
+    "trades": "5"
   },
   "FSBE": {
     "date": "2026-11-17",
@@ -644,18 +641,18 @@
     "trades": "1"
   },
   "HBAG": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "HBAG",
     "name": "Baghdad Hotel",
-    "open": "13.0",
-    "high": "13.0",
-    "low": "12.8",
-    "close": "12.8",
+    "open": "12.8",
+    "high": "12.8",
+    "low": "12.5",
+    "close": "12.5",
     "prev_close": "12.8",
-    "change_pct": "0.0",
-    "volume": "39846",
-    "value_iqd": "511028.8",
-    "trades": "9"
+    "change_pct": "-2.34",
+    "volume": "50194",
+    "value_iqd": "628733.2",
+    "trades": "4"
   },
   "HBAY": {
     "date": "2026-12-16",
@@ -672,21 +669,21 @@
     "trades": "3"
   },
   "HISH": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "HISH",
     "name": "Ishtar Hotels",
-    "open": "9.14",
+    "open": "9.2",
     "high": "9.2",
-    "low": "9.14",
+    "low": "9.16",
     "close": "9.2",
-    "prev_close": "9.14",
-    "change_pct": "0.66",
-    "volume": "20984",
-    "value_iqd": "192943.76",
-    "trades": "4"
+    "prev_close": "9.2",
+    "change_pct": "0.0",
+    "volume": "146162",
+    "value_iqd": "1344610.4",
+    "trades": "6"
   },
   "HKAR": {
-    "date": "2026-12-13",
+    "date": "2026-12-21",
     "ticker": "HKAR",
     "name": "Rehab Karbalaa",
     "open": "0.39",
@@ -695,12 +692,12 @@
     "close": "0.39",
     "prev_close": "0.39",
     "change_pct": "0.0",
-    "volume": "27848",
-    "value_iqd": "10860.72",
-    "trades": "3"
+    "volume": "3500",
+    "value_iqd": "1365.0",
+    "trades": "2"
   },
   "HMAN": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "HMAN",
     "name": "Mansour Hotel",
     "open": "55.0",
@@ -709,9 +706,9 @@
     "close": "55.0",
     "prev_close": "55.0",
     "change_pct": "0.0",
-    "volume": "17000",
-    "value_iqd": "935000.0",
-    "trades": "3"
+    "volume": "5000",
+    "value_iqd": "275000.0",
+    "trades": "1"
   },
   "HNTI": {
     "date": "2026-12-09",
@@ -778,59 +775,59 @@
     "trades": "0"
   },
   "IBSD": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "IBSD",
     "name": "Baghdad Soft Drinks",
     "open": "5.3",
-    "high": "5.32",
-    "low": "5.3",
-    "close": "5.3",
+    "high": "5.5",
+    "low": "5.28",
+    "close": "5.45",
     "prev_close": "5.3",
-    "change_pct": "0.0",
-    "volume": "3032157",
-    "value_iqd": "16089522.98",
-    "trades": "99"
+    "change_pct": "2.83",
+    "volume": "22437610",
+    "value_iqd": "120447149.8",
+    "trades": "126"
   },
   "IELI": {
-    "date": "2026-12-13",
+    "date": "2026-12-21",
     "ticker": "IELI",
     "name": "Electronic Industry",
-    "open": "1.36",
-    "high": "1.36",
-    "low": "1.36",
-    "close": "1.36",
+    "open": "1.31",
+    "high": "1.31",
+    "low": "1.31",
+    "close": "1.31",
     "prev_close": "1.36",
-    "change_pct": "0.0",
-    "volume": "1000",
-    "value_iqd": "1360.0",
-    "trades": "1"
+    "change_pct": "-3.68",
+    "volume": "500000",
+    "value_iqd": "655000.0",
+    "trades": "3"
   },
   "IFCM": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "IFCM",
     "name": "Fallujah for construction Materials",
     "open": "2.64",
-    "high": "2.64",
-    "low": "2.63",
-    "close": "2.64",
-    "prev_close": "2.62",
-    "change_pct": "0.76",
-    "volume": "958898",
-    "value_iqd": "2529330.72",
-    "trades": "12"
+    "high": "2.67",
+    "low": "2.64",
+    "close": "2.67",
+    "prev_close": "2.64",
+    "change_pct": "1.14",
+    "volume": "1121694",
+    "value_iqd": "2981570.56",
+    "trades": "23"
   },
   "IHFI": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "IHFI",
     "name": "National Furniture Industries",
-    "open": "0.88",
-    "high": "0.88",
-    "low": "0.88",
-    "close": "0.88",
+    "open": "0.9",
+    "high": "0.9",
+    "low": "0.9",
+    "close": "0.9",
     "prev_close": "0.88",
-    "change_pct": "0.0",
-    "volume": "113",
-    "value_iqd": "99.44",
+    "change_pct": "2.27",
+    "volume": "10000",
+    "value_iqd": "9000.0",
     "trades": "1"
   },
   "IHLI": {
@@ -848,63 +845,63 @@
     "trades": "1"
   },
   "IICM": {
-    "date": "2026-12-16",
+    "date": "2026-12-21",
     "ticker": "IICM",
     "name": "Iraqi Carton Manufactories",
-    "open": "1.4",
-    "high": "1.4",
-    "low": "1.4",
-    "close": "1.4",
-    "prev_close": "1.39",
-    "change_pct": "0.72",
-    "volume": "100000",
-    "value_iqd": "140000.0",
-    "trades": "1"
+    "open": "1.47",
+    "high": "1.47",
+    "low": "1.47",
+    "close": "1.47",
+    "prev_close": "1.4",
+    "change_pct": "5.0",
+    "volume": "200000",
+    "value_iqd": "294000.0",
+    "trades": "2"
   },
   "IIDP": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "IIDP",
     "name": "Iraqi Date Processing and Marketing",
-    "open": "2.24",
-    "high": "2.35",
-    "low": "2.14",
+    "open": "2.34",
+    "high": "2.45",
+    "low": "2.34",
     "close": "2.34",
-    "prev_close": "2.24",
-    "change_pct": "4.46",
-    "volume": "3182748",
-    "value_iqd": "7460530.72",
-    "trades": "32"
+    "prev_close": "2.34",
+    "change_pct": "0.0",
+    "volume": "976603",
+    "value_iqd": "2345913.16",
+    "trades": "21"
   },
   "IIEW": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "IIEW",
     "name": "Iraqi Engineering Works",
-    "open": "5.49",
+    "open": "5.5",
     "high": "5.5",
-    "low": "5.49",
+    "low": "5.5",
     "close": "5.5",
-    "prev_close": "5.0",
-    "change_pct": "10.0",
-    "volume": "370000",
-    "value_iqd": "2033300.0",
-    "trades": "5"
+    "prev_close": "5.5",
+    "change_pct": "0.0",
+    "volume": "100000",
+    "value_iqd": "550000.0",
+    "trades": "2"
   },
   "IITC": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "IITC",
     "name": "Iraqi For Tufted Carpets",
     "open": "15.0",
     "high": "15.0",
-    "low": "14.8",
-    "close": "14.8",
-    "prev_close": "15.0",
-    "change_pct": "-1.33",
-    "volume": "45000",
-    "value_iqd": "669750.0",
-    "trades": "4"
+    "low": "15.0",
+    "close": "15.0",
+    "prev_close": "14.8",
+    "change_pct": "1.35",
+    "volume": "75000",
+    "value_iqd": "1125000.0",
+    "trades": "5"
   },
   "IKFP": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "IKFP",
     "name": "Kirkuk producing constructional materials",
     "close": "1.92",
@@ -912,46 +909,46 @@
     "trades": "0"
   },
   "IKHC": {
-    "date": "2026-12-16",
+    "date": "2026-12-21",
     "ticker": "IKHC",
     "name": "Al -Khazer Construction Materials",
-    "open": "1.05",
-    "high": "1.05",
-    "low": "1.05",
-    "close": "1.05",
+    "open": "1.1",
+    "high": "1.1",
+    "low": "1.1",
+    "close": "1.1",
     "prev_close": "1.05",
-    "change_pct": "0.0",
-    "volume": "175000",
-    "value_iqd": "183750.0",
+    "change_pct": "4.76",
+    "volume": "5000000",
+    "value_iqd": "5500000.0",
     "trades": "1"
   },
   "IKLV": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "IKLV",
     "name": "Al-Kindi of Veterinary Vaccines",
-    "open": "2.5",
-    "high": "2.5",
-    "low": "2.5",
-    "close": "2.5",
-    "prev_close": "2.3",
-    "change_pct": "8.7",
-    "volume": "4373",
-    "value_iqd": "10932.5",
+    "open": "2.6",
+    "high": "2.6",
+    "low": "2.6",
+    "close": "2.6",
+    "prev_close": "2.5",
+    "change_pct": "4.0",
+    "volume": "331",
+    "value_iqd": "860.6",
     "trades": "1"
   },
   "IMAP": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "IMAP",
     "name": "Al-Mansour Pharmaceuticals Industries",
     "open": "1.97",
     "high": "1.97",
-    "low": "1.95",
-    "close": "1.95",
-    "prev_close": "1.97",
-    "change_pct": "-1.02",
-    "volume": "114914",
-    "value_iqd": "224699.86",
-    "trades": "11"
+    "low": "1.97",
+    "close": "1.97",
+    "prev_close": "1.95",
+    "change_pct": "1.03",
+    "volume": "23902",
+    "value_iqd": "47086.94",
+    "trades": "5"
   },
   "IMCI": {
     "date": "2026-11-25",
@@ -984,21 +981,21 @@
     "trades": "0"
   },
   "IMOS": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "ticker": "IMOS",
     "name": "Modren Sweing",
     "open": "5.6",
     "high": "5.6",
     "low": "5.5",
     "close": "5.5",
-    "prev_close": "5.75",
-    "change_pct": "-4.35",
-    "volume": "249566",
-    "value_iqd": "1384388.0",
-    "trades": "4"
+    "prev_close": "5.5",
+    "change_pct": "0.0",
+    "volume": "318833",
+    "value_iqd": "1763581.5",
+    "trades": "5"
   },
   "INCP": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "INCP",
     "name": "National Chemical &Plastic",
     "open": "1.91",
@@ -1007,23 +1004,23 @@
     "close": "1.91",
     "prev_close": "1.91",
     "change_pct": "0.0",
-    "volume": "3122",
-    "value_iqd": "5963.02",
+    "volume": "2706",
+    "value_iqd": "5168.46",
     "trades": "2"
   },
   "INFF": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "INFF",
     "name": "National Food Industries Company",
-    "high": "0.45",
-    "low": "0.43",
-    "close": "0.43",
-    "volume": "2442930",
-    "value_iqd": "1051182.49",
-    "trades": "7"
+    "high": "0.47",
+    "low": "0.45",
+    "close": "0.45",
+    "volume": "563000",
+    "value_iqd": "254250.0",
+    "trades": "4"
   },
   "IRMC": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "IRMC",
     "name": "Ready Made Clothes",
     "open": "2.13",
@@ -1032,23 +1029,23 @@
     "close": "2.13",
     "prev_close": "2.13",
     "change_pct": "0.0",
-    "volume": "46668",
-    "value_iqd": "99402.84",
+    "volume": "25667",
+    "value_iqd": "54670.71",
     "trades": "1"
   },
   "ITLI": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "ITLI",
     "name": "The Light Industries",
-    "open": "1.17",
+    "open": "1.15",
     "high": "1.17",
     "low": "1.15",
-    "close": "1.15",
-    "prev_close": "1.17",
-    "change_pct": "-1.71",
-    "volume": "3400100",
-    "value_iqd": "3910117.0",
-    "trades": "10"
+    "close": "1.17",
+    "prev_close": "1.15",
+    "change_pct": "1.74",
+    "volume": "257560",
+    "value_iqd": "301194.0",
+    "trades": "2"
   },
   "NAHF": {
     "date": "2026-11-24",
@@ -1079,42 +1076,42 @@
     "trades": "4"
   },
   "NAUR": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "NAUR",
     "name": "UR International Insurance Company",
     "volume": "0",
     "trades": "0"
   },
   "NBAD": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "NBAD",
     "name": "Al Badia Insurance",
     "volume": "0",
     "trades": "0"
   },
   "NBAT": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "NBAT",
     "name": "Batek Insurance Company",
     "volume": "0",
     "trades": "0"
   },
   "NDAR": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "NDAR",
     "name": "Dar Altheqa Insurance Company",
     "volume": "0",
     "trades": "0"
   },
   "NDIL": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "NDIL",
     "name": "Dilina Insurance Company",
     "volume": "0",
     "trades": "0"
   },
   "NDSA": {
-    "date": "2026-12-17",
+    "date": "2026-12-21",
     "ticker": "NDSA",
     "name": "Dar Al-Salam for Insurance",
     "open": "0.65",
@@ -1123,12 +1120,12 @@
     "close": "0.65",
     "prev_close": "0.65",
     "change_pct": "0.0",
-    "volume": "700000",
-    "value_iqd": "455000.0",
+    "volume": "500000",
+    "value_iqd": "325000.0",
     "trades": "1"
   },
   "NELF": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "NELF",
     "name": "Elaf Insurance",
     "close": "1.0",
@@ -1136,56 +1133,56 @@
     "trades": "0"
   },
   "NGAT": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "NGAT",
     "name": "Asia Gate Insurance Company",
     "volume": "0",
     "trades": "0"
   },
   "NGIO": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "NGIO",
     "name": "International Insurance Company",
     "volume": "0",
     "trades": "0"
   },
   "NGIR": {
-    "date": "2026-12-13",
+    "date": "2026-12-21",
     "ticker": "NGIR",
     "name": "Gulf Insurance",
-    "open": "0.53",
-    "high": "0.53",
-    "low": "0.53",
-    "close": "0.53",
+    "open": "0.52",
+    "high": "0.52",
+    "low": "0.52",
+    "close": "0.52",
     "prev_close": "0.53",
-    "change_pct": "0.0",
-    "volume": "1125",
-    "value_iqd": "596.25",
-    "trades": "1"
+    "change_pct": "-1.89",
+    "volume": "100000",
+    "value_iqd": "52000.0",
+    "trades": "3"
   },
   "NHAM": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "NHAM",
     "name": "Al-Hamraa for Insurance",
-    "open": "3.35",
+    "open": "3.43",
     "high": "3.44",
-    "low": "3.35",
-    "close": "3.43",
-    "prev_close": "3.44",
-    "change_pct": "-0.29",
-    "volume": "103000",
-    "value_iqd": "354261.88",
+    "low": "3.34",
+    "close": "3.34",
+    "prev_close": "3.43",
+    "change_pct": "-2.62",
+    "volume": "51756",
+    "value_iqd": "173516.7",
     "trades": "6"
   },
   "NKHA": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "NKHA",
     "name": "Al-Khair Insurance Company",
     "volume": "0",
     "trades": "0"
   },
   "NKUI": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "NKUI",
     "name": "Kurdistan Insurance",
     "close": "0.5",
@@ -1193,28 +1190,28 @@
     "trades": "0"
   },
   "NMAS": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "NMAS",
     "name": "Almaseer lnsurance Company",
     "volume": "0",
     "trades": "0"
   },
   "NQAB": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "NQAB",
     "name": "Al-Qabas Insurance Company",
     "volume": "0",
     "trades": "0"
   },
   "NSDQ": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "NSDQ",
     "name": "Al-Sadiq Insurance Company",
     "volume": "0",
     "trades": "0"
   },
   "NSHA": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "NSHA",
     "name": "Shatt Al Arab Insurance",
     "close": "1.0",
@@ -1222,60 +1219,60 @@
     "trades": "0"
   },
   "NSHQ": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "NSHQ",
     "name": "Shariq Insurance Company",
     "volume": "0",
     "trades": "0"
   },
   "NSIA": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "NSIA",
     "name": "Asia Insurance Company",
     "volume": "0",
     "trades": "0"
   },
   "NUNI": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "NUNI",
     "name": "International Union Insurance Company",
     "volume": "0",
     "trades": "0"
   },
   "NZA": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "NZA",
     "name": "Zain lnsurance Company",
     "volume": "0",
     "trades": "0"
   },
   "OMWJ": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "OMWJ",
     "name": "Amwaj lnternational  Real Estate",
-    "open": "114.0",
-    "high": "115.8",
-    "low": "113.0",
-    "close": "115.0",
-    "prev_close": "114.0",
-    "change_pct": "0.88",
-    "volume": "58885",
-    "value_iqd": "6720874.2",
-    "trades": "34"
+    "open": "115.0",
+    "high": "117.0",
+    "low": "114.1",
+    "close": "116.5",
+    "prev_close": "115.0",
+    "change_pct": "1.3",
+    "volume": "88068",
+    "value_iqd": "10162730.0",
+    "trades": "33"
   },
   "SAEI": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "SAEI",
     "name": "Al-Ameen Estate Investment",
-    "open": "1.17",
-    "high": "1.17",
+    "open": "1.1",
+    "high": "1.1",
     "low": "1.1",
     "close": "1.1",
-    "prev_close": "1.17",
-    "change_pct": "-5.98",
-    "volume": "516600",
-    "value_iqd": "569133.93",
-    "trades": "9"
+    "prev_close": "1.1",
+    "change_pct": "0.0",
+    "volume": "276251",
+    "value_iqd": "303876.1",
+    "trades": "7"
   },
   "SBAG": {
     "date": "2026-12-15",
@@ -1292,18 +1289,18 @@
     "trades": "7"
   },
   "SBPT": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "SBPT",
     "name": "Baghdad - Iraq Transportation",
-    "open": "17.3",
+    "open": "17.8",
     "high": "17.8",
-    "low": "17.3",
+    "low": "17.8",
     "close": "17.8",
-    "prev_close": "18.0",
-    "change_pct": "-1.11",
-    "volume": "315156",
-    "value_iqd": "5591998.8",
-    "trades": "6"
+    "prev_close": "17.8",
+    "change_pct": "0.0",
+    "volume": "710581",
+    "value_iqd": "12648341.8",
+    "trades": "4"
   },
   "SIBD": {
     "date": "2026-11-25",
@@ -1314,18 +1311,18 @@
     "trades": "0"
   },
   "SIGT": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "SIGT",
     "name": "General Transportation",
     "open": "1.2",
     "high": "1.2",
     "low": "1.2",
     "close": "1.2",
-    "prev_close": "1.15",
-    "change_pct": "4.35",
-    "volume": "5000",
-    "value_iqd": "6000.0",
-    "trades": "1"
+    "prev_close": "1.2",
+    "change_pct": "0.0",
+    "volume": "123383",
+    "value_iqd": "148059.6",
+    "trades": "9"
   },
   "SKTA": {
     "date": "2026-12-16",
@@ -1342,32 +1339,32 @@
     "trades": "20"
   },
   "SMOF": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "SMOF",
     "name": "Al-Mosul for funfairs",
     "open": "6.6",
     "high": "6.6",
-    "low": "6.6",
-    "close": "6.6",
-    "prev_close": "6.65",
-    "change_pct": "-0.75",
-    "volume": "84497",
-    "value_iqd": "557680.2",
-    "trades": "2"
+    "low": "6.3",
+    "close": "6.3",
+    "prev_close": "6.6",
+    "change_pct": "-4.55",
+    "volume": "168973",
+    "value_iqd": "1082493.9",
+    "trades": "5"
   },
   "SMRI": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "SMRI",
     "name": "Mamoura Realestate",
-    "open": "1.85",
-    "high": "1.89",
-    "low": "1.85",
+    "open": "1.89",
+    "high": "1.93",
+    "low": "1.88",
     "close": "1.89",
-    "prev_close": "1.85",
-    "change_pct": "2.16",
-    "volume": "44390952",
-    "value_iqd": "83416806.67",
-    "trades": "381"
+    "prev_close": "1.89",
+    "change_pct": "0.0",
+    "volume": "64814043",
+    "value_iqd": "123252384.28",
+    "trades": "171"
   },
   "SNUC": {
     "date": "2026-12-13",
@@ -1384,39 +1381,39 @@
     "trades": "2"
   },
   "SYAM": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "SYAM",
     "name": "Blue Yam General Trading Company",
     "volume": "0",
     "trades": "0"
   },
   "TASC": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "TASC",
     "name": "Asia Cell Telecommunication",
-    "open": "13.2",
-    "high": "13.22",
-    "low": "13.1",
-    "close": "13.21",
-    "prev_close": "13.2",
-    "change_pct": "0.08",
-    "volume": "5129384",
-    "value_iqd": "67601948.02",
-    "trades": "129"
+    "open": "13.21",
+    "high": "13.6",
+    "low": "13.21",
+    "close": "13.6",
+    "prev_close": "13.21",
+    "change_pct": "2.95",
+    "volume": "20805783",
+    "value_iqd": "276658540.26",
+    "trades": "188"
   },
   "TZNI": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "ticker": "TZNI",
     "name": "Al-Khatam Telecom",
-    "open": "3.33",
-    "high": "3.33",
+    "open": "3.31",
+    "high": "3.31",
     "low": "3.31",
     "close": "3.31",
-    "prev_close": "3.33",
-    "change_pct": "-0.6",
-    "volume": "297059",
-    "value_iqd": "983980.12",
-    "trades": "7"
+    "prev_close": "3.31",
+    "change_pct": "0.0",
+    "volume": "13431",
+    "value_iqd": "44456.61",
+    "trades": "8"
   },
   "VAMF": {
     "date": "2026-12-08",
